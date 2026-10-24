@@ -1,0 +1,119 @@
+{
+  "skill_description": "XXD Panel 086｜Negative-Space Print Journal: keeps only the three to five visual facts that make a photo work and rebuilds them as a mid-century modernist limited-colour screen print — silhouettes, geometric shapes and simple colour blocks, with dry-brush, brayer texture, dragged ink, broken ink and uneven coverage — in two to four spot colours drawn from the photo; the subject is placed by its direction and weight rather than centred, often small or off to one side against a large, meaningful blank, with one focus and one main direction, and a few words in narrow, modernist letterpress-style type. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-086 or asks for mid-century screen print, limited-ink risograph or whitespace-led printmaking poster art from a photo.",
+  "short_description": "留白版画志：只留三到五个关键信息，做成大片留白、两到四色专印的中世纪现代主义丝网版画",
+  "zh-CN": {
+    "name": "留白版画志",
+    "tagline": "只留下照片里三到五个关键信息，压成一幅留白先行的限色丝网版画。",
+    "look": "照片只保留三到五个决定画面成立的视觉信息，用剪影、几何形和简洁色块重新塑造，环境只剩少数参与叙事的形状。画面有明显的丝网版画手感：干刷、滚墨、横向拖墨、飞白、断墨和不均匀覆盖，偶尔加一个圆、一条色带或弧线建立秩序。颜色压缩成两到四种来自照片的专色，通常是一个鲜明主色、一个深色结构色和一个浅色纸基。主体按朝向和重量放置，常常偏小、偏到一侧，对着一大片有意味的空白；文字是几个窄体铅字感的短词，沿地平线、视觉轴线或空白边缘排开。",
+    "traits": [
+      "3–5个关键视觉信息",
+      "剪影几何",
+      "2–4色专印",
+      "干刷拖墨",
+      "一个焦点",
+      "大面积留白"
+    ],
+    "good": [
+      "主体和方向感都清楚的照片：海边的一个人、飞过的鸟、行驶的帆船",
+      "有地平线或大块天空、水面的风景：沙漠、海岸、田野上的一棵树",
+      "剪影鲜明的建筑或器物：灯塔、风车、一把椅子、一只花瓶"
+    ],
+    "poor": [
+      "需要保留很多元素或细节的照片：多人合影、热闹街景、复杂室内",
+      "以细腻光影、渐变或写实质感为重点的照片：人像特写、美食、产品",
+      "想要主体填满画面、多个视觉中心、光滑矢量或数字渐变的需求"
+    ]
+  },
+  "en": {
+    "name": "Negative-Space Print Journal",
+    "tagline": "Keeps three to five key facts from your photo and presses them into a whitespace-led, limited-colour screen print.",
+    "look": "Only the three to five visual facts that make the picture work are kept, rebuilt as silhouettes, geometric shapes and simple colour blocks, with just a few shapes of setting that matter to the story. The print texture is clear: dry brush, brayer marks, horizontally dragged ink, white streaks, broken ink and uneven coverage, sometimes with one circle, band or arc to add order. Colours are reduced to two to four spot colours from the photo, usually a vivid main colour, a dark structural colour and a pale paper tone. The subject is placed by its direction and weight, often small or pushed to one side against a large, meaningful blank, and a few short words in narrow letterpress-style type run along the horizon, an axis or the edge of the blank.",
+    "traits": [
+      "3–5 key visual facts",
+      "Silhouette geometry",
+      "2–4 spot colours",
+      "Dry-brush dragged ink",
+      "One focal point",
+      "Wide whitespace"
+    ],
+    "good": [
+      "Photos with a clear subject and direction: one person by the sea, a bird in flight, a sailing boat",
+      "Landscapes with a horizon or big sky or water: a desert, a coastline, one tree in a field",
+      "Buildings or objects with a strong silhouette: a lighthouse, a windmill, a chair, a vase"
+    ],
+    "poor": [
+      "Photos that need many elements or details kept: group shots, busy streets, complex interiors",
+      "Photos whose point is subtle light, gradients or realistic texture: close-up portraits, food, products",
+      "Requests for a subject that fills the frame, several focal points, smooth vectors or digital gradients"
+    ]
+  },
+  "ja": {
+    "name": "余白の版画手帳",
+    "tagline": "写真から大事な三〜五つの要素だけを残し、余白を主役にした限定色のシルクスクリーン版画にします。",
+    "look": "絵を成り立たせている三〜五つの視覚要素だけを残し、シルエット、幾何学形、簡潔な色面で作り直します。環境は物語に関わる少しの形だけです。画面には版画らしい手触りがはっきりあり、ドライブラシ、ローラーの跡、横に引きずったインク、かすれ、インク切れ、むらのある刷りが見え、ときに円、色帯、弧が一つ入って秩序を与えます。色は写真から取った二〜四色の特色にまとめ、たいていは鮮やかな主色、濃い構造色、淡い紙の色です。主役は向きと重さで位置が決まり、小さく片側に寄せられて、意味のある大きな余白と向き合います。文字は活字風の細身の書体の短い言葉を数語、地平線や視線の軸、余白の縁に沿って置きます。",
+    "traits": [
+      "3〜5つの要素",
+      "シルエットと幾何学",
+      "2〜4色の特色",
+      "ドライブラシの引きずり",
+      "焦点は一つ",
+      "広い余白"
+    ],
+    "good": [
+      "主役と向きがはっきりした写真：海辺の一人、飛ぶ鳥、帆走するヨット",
+      "地平線や大きな空・水面のある風景：砂漠、海岸線、野原の一本の木",
+      "シルエットの強い建物や器物：灯台、風車、椅子、花瓶"
+    ],
+    "poor": [
+      "多くの要素や細部を残したい写真：集合写真、にぎやかな通り、複雑な室内",
+      "繊細な光、グラデーション、写実的な質感が見どころの写真：人物のアップ、料理、商品",
+      "主役を画面いっぱいにしたい、焦点を複数にしたい、なめらかなベクターやデジタルのグラデーションを求める場合"
+    ]
+  },
+  "ko": {
+    "name": "여백의 판화 저널",
+    "tagline": "사진에서 핵심 정보 서너 개에서 다섯 개만 남겨, 여백이 먼저인 제한색 스크린 판화로 찍어 냅니다.",
+    "look": "그림을 성립시키는 시각 정보 서너 개에서 다섯 개만 남기고, 실루엣, 기하 도형, 간결한 색면으로 다시 만듭니다. 환경은 이야기에 필요한 몇 가지 형태만 남습니다. 판화 질감이 분명해서 마른 붓, 롤러 자국, 가로로 끌린 잉크, 비백, 끊긴 잉크, 고르지 않은 찍힘이 보이고, 가끔 원이나 색 띠, 호 하나가 질서를 더합니다. 색은 사진에서 가져온 두세 가지에서 네 가지 별색으로 줄이며, 보통 선명한 주색, 짙은 구조색, 연한 종이색입니다. 주인공은 방향과 무게에 따라 자리를 잡아 작게 한쪽으로 치우친 채 의미 있는 넓은 여백과 마주하고, 활판풍의 좁은 서체로 된 짧은 말 몇 개가 지평선, 시선 축, 여백 가장자리를 따라 놓입니다.",
+    "traits": [
+      "핵심 시각 정보 3~5개",
+      "실루엣 기하",
+      "2~4색 별색",
+      "마른 붓 끌린 잉크",
+      "하나의 초점",
+      "넓은 여백"
+    ],
+    "good": [
+      "주인공과 방향이 분명한 사진: 바닷가의 한 사람, 날아가는 새, 항해하는 돛단배",
+      "지평선이나 넓은 하늘·수면이 있는 풍경: 사막, 해안선, 들판의 나무 한 그루",
+      "실루엣이 강한 건물이나 사물: 등대, 풍차, 의자, 꽃병"
+    ],
+    "poor": [
+      "많은 요소나 세부를 남겨야 하는 사진: 단체 사진, 북적이는 거리, 복잡한 실내",
+      "섬세한 빛, 그러데이션, 사실적 질감이 핵심인 사진: 인물 클로즈업, 음식, 제품",
+      "주인공이 화면을 꽉 채우거나 초점이 여럿이거나 매끈한 벡터, 디지털 그러데이션을 원하는 경우"
+    ]
+  },
+  "ar": {
+    "name": "دفتر المطبوعات بالفراغ",
+    "tagline": "يُبقي من صورتك ثلاث إلى خمس معلومات أساسية ويطبعها طباعةً حريرية محدودة الألوان يقودها الفراغ.",
+    "look": "لا يُبقى إلا على ثلاث إلى خمس معلومات بصرية تقوم عليها الصورة، يُعاد بناؤها ظلالاً وأشكالاً هندسية وكتلاً لونية بسيطة، ولا يبقى من المكان إلا أشكال قليلة تخدم القصة. ملمس الطباعة واضح: فرشاة جافة وآثار أسطوانة الحبر وحبر مسحوب أفقياً وخطوط بيضاء وحبر متقطع وتغطية غير متساوية، وأحياناً دائرة أو شريط لوني أو قوس واحد يضفي النظام. تُختزل الألوان إلى لونين إلى أربعة ألوان طباعة من الصورة، غالباً لون رئيسي زاهٍ ولون داكن للبنية ولون ورق فاتح. يوضع العنصر وفق اتجاهه وثقله، وكثيراً ما يكون صغيراً أو مدفوعاً إلى جانب في مواجهة فراغ واسع ذي معنى، وتمتد كلمات قصيرة قليلة بحرف ضيق يشبه حروف الطباعة القديمة على خط الأفق أو محور بصري أو حافة الفراغ.",
+    "traits": [
+      "3–5 معلومات بصرية",
+      "ظلال وهندسة",
+      "2–4 ألوان طباعة",
+      "حبر مسحوب بفرشاة جافة",
+      "بؤرة واحدة",
+      "فراغ واسع"
+    ],
+    "good": [
+      "صور فيها عنصر واتجاه واضحان: شخص واحد قرب البحر، طائر محلّق، مركب شراعي مبحر",
+      "مناظر بأفق أو سماء أو ماء واسع: صحراء، ساحل، شجرة واحدة في حقل",
+      "مبانٍ أو أدوات ذات ظلّ قوي: منارة، طاحونة هواء، كرسي، مزهرية"
+    ],
+    "poor": [
+      "صور يلزم فيها الإبقاء على عناصر أو تفاصيل كثيرة: صور جماعية، شوارع صاخبة، غرف داخلية معقدة",
+      "صور قيمتها في الضوء الرقيق أو التدرجات أو الملمس الواقعي: صور الوجوه القريبة، الطعام، المنتجات",
+      "طلب عنصر يملأ الإطار أو عدة بؤر بصرية أو متجهات ملساء أو تدرجات رقمية"
+    ]
+  }
+}
