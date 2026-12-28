@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 086｜Negative-Space Print Journal: keeps only the three to five visual facts that make a photo work and rebuilds them as a mid-century modernist limited-colour screen print — silhouettes, geometric shapes and simple colour blocks, with dry-brush, brayer texture, dragged ink, broken ink and uneven coverage — in two to four spot colours drawn from the photo; the subject is placed by its direction and weight rather than centred, often small or off to one side against a large, meaningful blank, with one focus and one main direction, and a few words in narrow, modernist letterpress-style type. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-086 or asks for mid-century screen print, limited-ink risograph or whitespace-led printmaking poster art from a photo.",
-  "short_description": "留白版画志：只留三到五个关键信息，做成大片留白、两到四色专印的中世纪现代主义丝网版画",
+  "short_description": "断墨粗大字·限色丝网印·街角布告纸：只留三到五个关键信息，做成大片留白、两到四色专印的中世纪现代主义丝网版画",
   "zh-CN": {
-    "name": "留白版画志",
+    "name": "断墨粗大字·限色丝网印·街角布告纸",
+    "old_name": "留白版画志",
+    "open": "像拿蘸不满墨的滚筒，在粗纸上连着压了两三道亮色。色块亮得扎眼，细看却到处都是干刷拉出来的飞白。",
+    "points": [
+      {
+        "title": "三色印出一颗半木瓜",
+        "text": "切开的木瓜那张，黑褐瓜籽直接借瓜叶的深绿来印。不用另开一版黑墨，全图锁在黄橙绿里更利落透气。一窝圆粒夹着橙点嵌在橙色果肉里，照样认得出是木瓜。",
+        "sample": "sample-09.png"
+      },
+      {
+        "title": "色卡改行当山水",
+        "text": "粉绿弥散渐变那张，原图的底子只是几团糊开的粉红和青绿。成品把粉红叠成左边的山，青绿立成右边的山，底下拉出横向干刷条纹当水面。没形状的颜色一下有了远近，成了一幅山水。",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "空白别白空着，给它派个身份：这一片当天，那一片当海。写提示词时说清楚「留白当海面」，模型就不往里塞东西，主角小一点也显得开阔。画海鸥，只印翅膀和一道浪就够。",
+    "trick_prompt": "限色丝网版画，浅米白粗纸底，压成2–4种鲜明专色；只留3–5个关键形态，干刷拖墨出飞白，配几何圆块和粗粝窄体大字。",
+    "when": "颜色鲜明、轮廓也好认的照片：切开的水果、亮色的花朵、冰饮，甚至一张纯配色图。",
     "tagline": "只留下照片里三到五个关键信息，压成一幅留白先行的限色丝网版画。",
     "look": "照片只保留三到五个决定画面成立的视觉信息，用剪影、几何形和简洁色块重新塑造，环境只剩少数参与叙事的形状。画面有明显的丝网版画手感：干刷、滚墨、横向拖墨、飞白、断墨和不均匀覆盖，偶尔加一个圆、一条色带或弧线建立秩序。颜色压缩成两到四种来自照片的专色，通常是一个鲜明主色、一个深色结构色和一个浅色纸基。主体按朝向和重量放置，常常偏小、偏到一侧，对着一大片有意味的空白；文字是几个窄体铅字感的短词，沿地平线、视觉轴线或空白边缘排开。",
     "traits": [
