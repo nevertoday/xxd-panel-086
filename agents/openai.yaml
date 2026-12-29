@@ -1,7 +1,7 @@
 interface:
   display_name: "/xxd-panel-086"
   short_description: "断墨粗大字·限色丝网印·街角布告纸：只留三到五个关键信息，做成大片留白、两到四色专印的中世纪现代主义丝网版画"
-  default_prompt: "Use $xxd-panel-086 to turn my photo into Negative-Space Print Journal artwork."
+  default_prompt: "Use $xxd-panel-086 to turn my photo into Broken-Ink Type artwork."
 
 policy:
   allow_implicit_invocation: true

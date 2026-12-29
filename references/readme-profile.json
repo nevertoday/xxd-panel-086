@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 086｜Negative-Space Print Journal: keeps only the three to five visual facts that make a photo work and rebuilds them as a mid-century modernist limited-colour screen print — silhouettes, geometric shapes and simple colour blocks, with dry-brush, brayer texture, dragged ink, broken ink and uneven coverage — in two to four spot colours drawn from the photo; the subject is placed by its direction and weight rather than centred, often small or off to one side against a large, meaningful blank, with one focus and one main direction, and a few words in narrow, modernist letterpress-style type. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-086 or asks for mid-century screen print, limited-ink risograph or whitespace-led printmaking poster art from a photo.",
+  "skill_description": "XXD Panel 086｜Broken-Ink Type · Limited-Colour Screenprint · Street Notice: keeps only the three to five visual facts that make a photo work and rebuilds them as a mid-century modernist limited-colour screen print — silhouettes, geometric shapes and simple colour blocks, with dry-brush, brayer texture, dragged ink, broken ink and uneven coverage — in two to four spot colours drawn from the photo; the subject is placed by its direction and weight rather than centred, often small or off to one side against a large, meaningful blank, with one focus and one main direction, and a few words in narrow, modernist letterpress-style type. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-086 or asks for mid-century screen print, limited-ink risograph or whitespace-led printmaking poster art from a photo. Formerly Negative-Space Print Journal.",
   "short_description": "断墨粗大字·限色丝网印·街角布告纸：只留三到五个关键信息，做成大片留白、两到四色专印的中世纪现代主义丝网版画",
   "zh-CN": {
     "name": "断墨粗大字·限色丝网印·街角布告纸",
@@ -42,7 +42,24 @@
     ]
   },
   "en": {
-    "name": "Negative-Space Print Journal",
+    "name": "Broken-Ink Type · Limited-Colour Screenprint · Street Notice",
+    "old_name": "Negative-Space Print Journal",
+    "open": "It looks like a roller short on ink, pressed across rough paper in two or three bright passes. The colour blocks jump right off the sheet, yet up close they're streaked with dry-brush gaps.",
+    "points": [
+      {
+        "title": "One and a half papayas in three inks",
+        "text": "In the cut papaya print, the seeds, dark brown in the photo, borrow the deep green of the leaves. Skipping a separate black plate locks the whole image into yellow, orange and green, so it looks crisper and airier. A pocket of round seeds mixed with orange dots sits inside the orange flesh, and you still recognise a papaya straight away.",
+        "sample": "sample-09.png"
+      },
+      {
+        "title": "A colour card becomes a landscape",
+        "text": "In the pink and blue-green gradient piece, the original's background is just a few blurred patches of those two hues. The print layers the pink into hills on the left, shapes the blue-green into a hill on the right, and pulls horizontal dry-brush streaks underneath as water. Shapeless colour suddenly gains depth and becomes a landscape.",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "Don't let negative space just sit there. Give it a job: this stretch is sky, that stretch is sea. Say “use negative space as the sea” in your prompt and the model stops filling it up, so even with a small subject, the scene feels wide open. For a seagull, the wings and one wave are enough.",
+    "trick_prompt": "Limited-colour screenprint on rough pale cream paper, compressed to 2–4 bright spot colours; keep only 3–5 key shapes, with dragged dry-brush ink and broken-ink gaps, paired with geometric circles and large rough condensed type.",
+    "when": "Photos with bold colours and recognisable silhouettes: cut fruit, bright flowers, iced drinks, or even a plain colour palette image.",
     "tagline": "Keeps three to five key facts from your photo and presses them into a whitespace-led, limited-colour screen print.",
     "look": "Only the three to five visual facts that make the picture work are kept, rebuilt as silhouettes, geometric shapes and simple colour blocks, with just a few shapes of setting that matter to the story. The print texture is clear: dry brush, brayer marks, horizontally dragged ink, white streaks, broken ink and uneven coverage, sometimes with one circle, band or arc to add order. Colours are reduced to two to four spot colours from the photo, usually a vivid main colour, a dark structural colour and a pale paper tone. The subject is placed by its direction and weight, often small or pushed to one side against a large, meaningful blank, and a few short words in narrow letterpress-style type run along the horizon, an axis or the edge of the blank.",
     "traits": [
@@ -65,15 +82,32 @@
     ]
   },
   "ja": {
-    "name": "余白の版画手帳",
-    "tagline": "写真から大事な三〜五つの要素だけを残し、余白を主役にした限定色のシルクスクリーン版画にします。",
+    "name": "かすれた太字・色数を絞ったシルクスクリーン・街角の貼り紙",
+    "old_name": "余白の版画手帳",
+    "open": "インクを少なめにつけたローラーで、粗い紙に明るい色を2、3回続けて刷ったような仕上がりです。色面はまぶしいほど鮮やかなのに、よく見るとあちこちにドライブラシで引いたかすれが残っています。",
+    "points": [
+      {
+        "title": "3色で刷るパパイヤ1個半",
+        "text": "切ったパパイヤの1枚では、こげ茶色の種を葉と同じ濃い緑で刷っています。黒の版を別に作らなくていいので、画面全体を黄色・オレンジ・緑の3色にまとめられ、すっきりして抜け感が出ます。オレンジ色の果肉に、丸い粒とオレンジの点が混ざったかたまりが収まっていて、それでもちゃんとパパイヤだと分かります。",
+        "sample": "sample-09.png"
+      },
+      {
+        "title": "色見本が山と水の風景に転職",
+        "text": "ピンクと青緑のグラデーションの1枚は、元画像の背景では色がぼんやりにじんでいるだけです。仕上がりでは、左はピンクを重ねて山にし、右は青緑で山を描き、下には横方向のドライブラシのすじを引いて水面にしています。形のない色に一気に遠近感が生まれて、山と水の風景になりました。",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "余白はただ空けておくのではなく、役割を決めてあげます。ここは空、あそこは海、といった具合です。プロンプトで「余白を海面にする」と書いておけば、モデルがそこに余計なものを詰め込まず、主役が小さくても広々して見えます。カモメを描くなら、翼と1本の波を刷るだけで十分です。",
+    "trick_prompt": "色数を絞ったシルクスクリーン版画。淡い生成りの粗い紙地を使い、鮮やかな特色は2〜4色にする。主要な形を3〜5個だけ残し、ドライブラシでインクを引きずってかすれを出し、幾何学的な丸と、ざらついた長体の大きな文字を組み合わせる。",
+    "when": "色が鮮やかで、輪郭のはっきりした写真に向いています。切った果物や明るい色の花、冷たいドリンク、さらに配色だけの画像にも使えます。",
+    "tagline": "写真から大事な情報を3〜5つだけ残し、余白が主役の、色数を絞ったシルクスクリーン版画に刷り上げます。",
     "look": "絵を成り立たせている三〜五つの視覚要素だけを残し、シルエット、幾何学形、簡潔な色面で作り直します。環境は物語に関わる少しの形だけです。画面には版画らしい手触りがはっきりあり、ドライブラシ、ローラーの跡、横に引きずったインク、かすれ、インク切れ、むらのある刷りが見え、ときに円、色帯、弧が一つ入って秩序を与えます。色は写真から取った二〜四色の特色にまとめ、たいていは鮮やかな主色、濃い構造色、淡い紙の色です。主役は向きと重さで位置が決まり、小さく片側に寄せられて、意味のある大きな余白と向き合います。文字は活字風の細身の書体の短い言葉を数語、地平線や視線の軸、余白の縁に沿って置きます。",
     "traits": [
-      "3〜5つの要素",
-      "シルエットと幾何学",
-      "2〜4色の特色",
-      "ドライブラシの引きずり",
-      "焦点は一つ",
+      "3〜5つの大事な視覚情報",
+      "幾何学的なシルエット",
+      "2〜4色の特色刷り",
+      "ドライブラシのかすれ",
+      "1つの焦点",
       "広い余白"
     ],
     "good": [
@@ -88,15 +122,32 @@
     ]
   },
   "ko": {
-    "name": "여백의 판화 저널",
-    "tagline": "사진에서 핵심 정보 서너 개에서 다섯 개만 남겨, 여백이 먼저인 제한색 스크린 판화로 찍어 냅니다.",
+    "name": "잉크 끊긴 큰 글씨 · 색 줄인 실크스크린 · 벽보",
+    "old_name": "여백의 판화 저널",
+    "open": "잉크가 덜 묻은 롤러로 거친 종이 위에 밝은 색 두세 가지를 연달아 찍어 누른 것 같아요. 색면은 눈이 따가울 만큼 밝은데, 가까이 들여다보면 곳곳이 드라이 브러시로 쓸어 낸 듯 잉크가 끊겨 하얗게 비어 있어요.",
+    "points": [
+      {
+        "title": "세 가지 색으로 찍은 파파야 한 개 반",
+        "text": "자른 파파야 쪽을 보면, 사진 속 검은 갈색 씨앗을 잎사귀의 짙은 초록색으로 그대로 찍었어요. 검은 잉크 판을 따로 만들지 않고 그림 전체를 노랑, 주황, 초록으로만 묶어 두니 훨씬 깔끔하고 시원해 보여요. 주황색 점이 섞인 짙은 초록색 둥근 씨앗 뭉치가 주황색 과육 안에 박혀 있어도 여전히 파파야로 알아볼 수 있어요.",
+        "sample": "sample-09.png"
+      },
+      {
+        "title": "산수화가 된 컬러칩",
+        "text": "분홍과 청록이 번진 그라데이션 카드 쪽을 보면, 분홍과 청록이 번진 그라데이션 카드 쪽을 보면, 원본의 바탕은 그저 흐릿하게 퍼진 분홍색과 청록색 덩어리 몇 개뿐이에요. 그런데 그림에서는 분홍색을 겹쳐 왼쪽 산으로 쌓고, 청록색으로 오른쪽 산을 세운 뒤, 아래쪽에는 가로 방향 드라이 브러시 줄무늬를 그어 수면으로 만들었어요. 형태도 없던 색이 단번에 원근감을 얻어 한 폭의 산수 풍경이 됐어요.",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "여백을 그냥 비워 두지 말고 역할을 하나씩 맡겨 보세요. 이쪽은 하늘, 저쪽은 바다 이런 식으로요. 프롬프트에 '여백은 바다로'라고 분명히 적어 두면 모델이 빈자리에 다른 요소를 채워 넣지 않아서, 주인공이 작아도 화면이 탁 트여 보여요. 갈매기를 그린다면 날개와 파도 한 줄만 찍어도 충분해요.",
+    "trick_prompt": "색 수를 줄인 실크스크린 판화, 옅은 미색의 거친 종이 바탕, 선명한 별색 2–4가지로 압축, 핵심 형태 3–5개만 남기고 드라이 브러시로 쓸어 잉크가 끊기며 종이가 비치는 질감 표현, 기하학적 원형 색면과 거칠고 좁은 서체의 큰 글씨 배치.",
+    "when": "색이 뚜렷하고 윤곽도 한눈에 들어오는 사진에 잘 맞아요. 자른 과일, 색이 밝은 꽃, 아이스 음료, 심지어 배색만 있는 이미지에도 쓸 수 있어요.",
+    "tagline": "사진 속 핵심 정보 3–5개만 남겨, 여백을 앞세우고 색 수를 줄인 실크스크린 판화로 찍어 냅니다.",
     "look": "그림을 성립시키는 시각 정보 서너 개에서 다섯 개만 남기고, 실루엣, 기하 도형, 간결한 색면으로 다시 만듭니다. 환경은 이야기에 필요한 몇 가지 형태만 남습니다. 판화 질감이 분명해서 마른 붓, 롤러 자국, 가로로 끌린 잉크, 비백, 끊긴 잉크, 고르지 않은 찍힘이 보이고, 가끔 원이나 색 띠, 호 하나가 질서를 더합니다. 색은 사진에서 가져온 두세 가지에서 네 가지 별색으로 줄이며, 보통 선명한 주색, 짙은 구조색, 연한 종이색입니다. 주인공은 방향과 무게에 따라 자리를 잡아 작게 한쪽으로 치우친 채 의미 있는 넓은 여백과 마주하고, 활판풍의 좁은 서체로 된 짧은 말 몇 개가 지평선, 시선 축, 여백 가장자리를 따라 놓입니다.",
     "traits": [
-      "핵심 시각 정보 3~5개",
-      "실루엣 기하",
-      "2~4색 별색",
-      "마른 붓 끌린 잉크",
-      "하나의 초점",
+      "핵심 시각 정보 3–5개",
+      "기하학적 실루엣",
+      "별색 2–4가지 인쇄",
+      "드라이 브러시 잉크 끊김",
+      "초점 하나",
       "넓은 여백"
     ],
     "good": [
@@ -111,16 +162,33 @@
     ]
   },
   "ar": {
-    "name": "دفتر المطبوعات بالفراغ",
-    "tagline": "يُبقي من صورتك ثلاث إلى خمس معلومات أساسية ويطبعها طباعةً حريرية محدودة الألوان يقودها الفراغ.",
+    "name": "حروف ضخمة متقطعة الحبر · طباعة بالشاشة الحريرية · ملصق شارع",
+    "old_name": "دفتر المطبوعات بالفراغ",
+    "open": "كأنك مرّرتَ أسطوانة ناقصة الحبر على ورق خشن، وطبعتَ بها لونين أو ثلاثة ألوان زاهية متتالية. تسطع كتل اللون حتى تخطف العين، لكنك إن دققتَ النظر وجدتَ في كل مكان فراغات بيضاء متقطعة خلّفتها فرشاة شبه جافة.",
+    "points": [
+      {
+        "title": "ثلاثة ألوان لحبّة بابايا ونصف",
+        "text": "في صورة البابايا المقطوعة، تستعير البذور البنية الداكنة اللون الأخضر الغامق لأوراق البابايا لتُطبع به. بلا حاجة إلى شاشة حبر أسود مستقلة، تبقى الصورة كلها محصورة في الأصفر والبرتقالي والأخضر، فتبدو أنظف وأكثر رحابةً. ويظلّ تجمّع البذور الدائرية التي تتخلّلها نقاط برتقالية وسط اللبّ البرتقالي كافياً للتعرّف على البابايا.",
+        "sample": "sample-09.png"
+      },
+      {
+        "title": "بطاقة ألوان تصير جبالاً وماءً",
+        "text": "في صورة التدرّج الضبابي الوردي والأخضر، لا تتكوّن خلفية الأصل إلا من بضع بقع ضبابية من الوردي والأخضر المزرقّ. يحوّل العمل اللون الوردي إلى جبال متراكبة على اليسار، ويشكّل بالأخضر المزرقّ جبلاً على اليمين، ويسحب في الأسفل خطوطاً أفقية بفرشاة شبه جافة تمثّل سطح الماء. هكذا تكتسب الألوان التي كانت بلا شكل إحساساً بالقرب والبعد، وتتحوّل إلى مشهد جبال وماء.",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "لا تترك الفراغ بلا وظيفة، بل أعطِه دوراً: هذه المساحة هي السماء، وتلك هي البحر. اكتب بوضوح في الموجّه «اجعل الفراغ سطح بحر»، فلن يحشو النموذج المساحة بعناصر إضافية، وسيبدو المشهد رحباً حتى لو صغُر حجم العنصر الرئيس. وإذا أردتَ رسم نورس، يكفي أن تطبع الجناحين وموجةً واحدة.",
+    "trick_prompt": "طباعة بالشاشة الحريرية محدودة الألوان، على ورق خشن بلون أبيض مائل إلى البيج الفاتح، مختزلة في 2–4 ألوان طباعة خاصة زاهية؛ مع الإبقاء على 3–5 أشكال أساسية فقط، وحبر مسحوب بفرشاة شبه جافة يترك فراغات بيضاء متقطعة، مع أقراص هندسية وكلمات بحجم كبير بخط ضيق وخشن.",
+    "when": "الصور ذات الألوان الزاهية ومحيط الشكل الذي يسهل التعرّف عليه: الفاكهة المقطوعة، والأزهار المشرقة، والمشروبات المثلجة، وحتى بطاقة ألوان خالصة.",
+    "tagline": "يُبقي على ثلاثة إلى خمسة عناصر أساسية فقط من صورتك، ويختزلها في مطبوعة بالشاشة الحريرية محدودة الألوان تكون الأولوية فيها للفراغ.",
     "look": "لا يُبقى إلا على ثلاث إلى خمس معلومات بصرية تقوم عليها الصورة، يُعاد بناؤها ظلالاً وأشكالاً هندسية وكتلاً لونية بسيطة، ولا يبقى من المكان إلا أشكال قليلة تخدم القصة. ملمس الطباعة واضح: فرشاة جافة وآثار أسطوانة الحبر وحبر مسحوب أفقياً وخطوط بيضاء وحبر متقطع وتغطية غير متساوية، وأحياناً دائرة أو شريط لوني أو قوس واحد يضفي النظام. تُختزل الألوان إلى لونين إلى أربعة ألوان طباعة من الصورة، غالباً لون رئيسي زاهٍ ولون داكن للبنية ولون ورق فاتح. يوضع العنصر وفق اتجاهه وثقله، وكثيراً ما يكون صغيراً أو مدفوعاً إلى جانب في مواجهة فراغ واسع ذي معنى، وتمتد كلمات قصيرة قليلة بحرف ضيق يشبه حروف الطباعة القديمة على خط الأفق أو محور بصري أو حافة الفراغ.",
     "traits": [
-      "3–5 معلومات بصرية",
-      "ظلال وهندسة",
-      "2–4 ألوان طباعة",
-      "حبر مسحوب بفرشاة جافة",
-      "بؤرة واحدة",
-      "فراغ واسع"
+      "3–5 عناصر بصرية أساسية",
+      "صور ظلية هندسية",
+      "2–4 ألوان طباعة خاصة",
+      "حبر مسحوب بفرشاة شبه جافة",
+      "نقطة تركيز واحدة",
+      "مساحة واسعة من الفراغ"
     ],
     "good": [
       "صور فيها عنصر واتجاه واضحان: شخص واحد قرب البحر، طائر محلّق، مركب شراعي مبحر",

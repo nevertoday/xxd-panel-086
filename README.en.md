@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 086｜Negative-Space Print Journal
+# XXD Panel 086｜Broken-Ink Type · Limited-Colour Screenprint · Street Notice
 
 **Keeps three to five key facts from your photo and presses them into a whitespace-led, limited-colour screen print.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+It looks like a roller short on ink, pressed across rough paper in two or three bright passes. The colour blocks jump right off the sheet, yet up close they're streaked with dry-brush gaps.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-09.png" alt="One and a half papayas in three inks"><br><strong>One and a half papayas in three inks</strong><br>In the cut papaya print, the seeds, dark brown in the photo, borrow the deep green of the leaves. Skipping a separate black plate locks the whole image into yellow, orange and green, so it looks crisper and airier. A pocket of round seeds mixed with orange dots sits inside the orange flesh, and you still recognise a papaya straight away.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-07.png" alt="A colour card becomes a landscape"><br><strong>A colour card becomes a landscape</strong><br>In the pink and blue-green gradient piece, the original's background is just a few blurred patches of those two hues. The print layers the pink into hills on the left, shapes the blue-green into a hill on the right, and pulls horizontal dry-brush streaks underneath as water. Shapeless colour suddenly gains depth and becomes a landscape.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Don't let negative space just sit there. Give it a job: this stretch is sky, that stretch is sea. Say “use negative space as the sea” in your prompt and the model stops filling it up, so even with a small subject, the scene feels wide open. For a seagull, the wings and one wave are enough.
+
+Copy this line:
+
+> Limited-colour screenprint on rough pale cream paper, compressed to 2–4 bright spot colours; keep only 3–5 key shapes, with dragged dry-brush ink and broken-ink gaps, paired with geometric circles and large rough condensed type.
+
+**When to use it:** Photos with bold colours and recognisable silhouettes: cut fruit, bright flowers, iced drinks, or even a plain colour palette image.
+
+**Formerly:** Negative-Space Print Journal<br>**Keywords:** 3–5 key visual facts · Silhouette geometry · 2–4 spot colours · Dry-brush dragged ink · One focal point · Wide whitespace
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 086 prompt.
 
-- **What it looks like:** Only the three to five visual facts that make the picture work are kept, rebuilt as silhouettes, geometric shapes and simple colour blocks, with just a few shapes of setting that matter to the story. The print texture is clear: dry brush, brayer marks, horizontally dragged ink, white streaks, broken ink and uneven coverage, sometimes with one circle, band or arc to add order. Colours are reduced to two to four spot colours from the photo, usually a vivid main colour, a dark structural colour and a pale paper tone. The subject is placed by its direction and weight, often small or pushed to one side against a large, meaningful blank, and a few short words in narrow letterpress-style type run along the horizon, an axis or the edge of the blank.
-- **Keywords:** 3–5 key visual facts · Silhouette geometry · 2–4 spot colours · Dry-brush dragged ink · One focal point · Wide whitespace
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
